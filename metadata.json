@@ -1,0 +1,6 @@
+{
+  "name": "Maison Levain",
+  "description": "An interactive walk through a Paris bakery — Maison Levain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
